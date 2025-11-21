@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOBILESTOP — Electric scooters, e-bikes, gadgets | Tirana</title>
+    <meta name="description" content="MOBILESTOP in Tirana — electric scooters, e-bikes, mobile gadgets and fast service. Contact us on WhatsApp +355695555561 or follow @mobilestop2 on Instagram.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="MOBILESTOP — Electric scooters, e-bikes, gadgets | Tirana">
+    <meta property="og:description" content="MOBILESTOP in Tirana — electric scooters, e-bikes, mobile gadgets and fast service.">
+    <meta property="og:image" content="/assets/hero.jpg">
+    <meta property="og:url" content="https://mobilestop.al">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/logo.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <div class="logo-shape"></div>
+                <div class="logo-shape"></div>
+                <div class="logo-shape"></div>
+            </div>
+            <h2 class="loading-text">MOBILESTOP</h2>
+            <div class="loading-progress">
+                <div class="progress-bar"></div>
+            </div>
+            <p class="loading-subtext">Electric Mobility Revolution</p>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">
+                    <div class="logo-mark">MS</div>
+                    <span class="logo-text">MOBILESTOP</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-actions">
+                    <a href="https://wa.me/355695555561" class="btn btn-small">Contact</a>
+                    <div class="nav-toggle" id="nav-toggle">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="hero-glow"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>⚡ Electric Mobility Experts</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Ride The Future</span>
+                    <span class="title-line accent">Live Electric</span>
+                </h1>
+                <p class="hero-subtitle">Premium electric scooters, e-bikes, and cutting-edge gadgets in Tirana. Experience urban mobility redefined with Albanian's trusted electric vehicle specialist.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Happy Riders</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Satisfaction</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">24h</div>
+                        <div class="stat-label">Support</div>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="#products" class="btn btn-primary">
+                        <span>Explore Products</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/355695555561" class="btn btn-secondary">
+                        <span>Get Expert Advice</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0034 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <img src="/assets/scooter-xiaomi.jpg" alt="Xiaomi Electric Scooter" loading="lazy">
+                    <div class="card-glow"></div>
+                </div>
+                <div class="floating-card card-2">
+                    <img src="/assets/ebike-c7lite.jpg" alt="C7 Lite E-Bike" loading="lazy">
+                    <div class="card-glow"></div>
+                </div>
+                <div class="floating-card card-3">
+                    <img src="/assets/speaker-earldom-a12.jpg" alt="Earldom A12 Speaker" loading="lazy">
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Premium Electric Collection</h2>
+                <p class="section-subtitle">Discover our curated selection of high-performance electric vehicles and gadgets</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-badge">Best Seller</div>
+                    <div class="product-image">
+                        <img src="/assets/scooter-xiaomi.jpg" alt="Xiaomi Electric Scooter — MOBILESTOP" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" data-product="xiaomi">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Electric Scooter</div>
+                        <h3 class="product-name">Xiaomi Mi Electric Scooter</h3>
+                        <div class="product-features">
+                            <span>⚡ 30km range</span>
+                            <span>🔄 Foldable</span>
+                            <span>📱 Smart control</span>
+                        </div>
+                        <p class="product-description">Professional-grade electric scooter with premium build quality. Perfect for urban commuting with exceptional battery life.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <div class="price-main">45,000 Lekë</div>
+                                <div class="price-note">Incl. VAT & warranty</div>
+                            </div>
+                            <a href="https://wa.me/355695555561?text=I'm%20interested%20in%20Xiaomi%20Electric%20Scooter" class="btn btn-outline">
+                                <span>Inquire Now</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-badge">New Arrival</div>
+                    <div class="product-image">
+                        <img src="/assets/ebike-c7lite.jpg" alt="C7 Lite E-Bike — MOBILESTOP" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" data-product="c7lite">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">E-Bike</div>
+                        <h3 class="product-name">C7 Lite City E-Bike</h3>
+                        <div class="product-features">
+                            <span>⚡ 36V Battery</span>
+                            <span>🚲 30 km/h</span>
+                            <span>💺 Comfort seat</span>
+                        </div>
+                        <p class="product-description">Designed for Albanian urban landscapes. Powerful motor, comfortable ride, and exceptional battery performance.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <div class="price-main">64,000 Lekë</div>
+                                <div class="price-note">Free assembly included</div>
+                            </div>
+                            <a href="https://wa.me/355695555561?text=I'm%20interested%20in%20C7%20Lite%20E-Bike" class="btn btn-outline">
+                                <span>Inquire Now</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-badge">Popular</div>
+                    <div class="product-image">
+                        <img src="/assets/speaker-earldom-a12.jpg" alt="Earldom A12 Wireless Speaker — MOBILESTOP" loading="lazy">
+                        <div class="product-overlay">
+                            <button class="quick-view" data-product="earldom">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Audio Gadget</div>
+                        <h3 class="product-name">Earldom A12 Wireless Speaker</h3>
+                        <div class="product-features">
+                            <span>🎵 Hi-Fi Sound</span>
+                            <span>🔋 12h battery</span>
+                            <span>💧 IPX7 waterproof</span>
+                        </div>
+                        <p class="product-description">Crystal clear audio with deep bass. Perfect for outdoor adventures and home entertainment.</p>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <div class="price-main">Contact for price</div>
+                                <div class="price-note">Multiple colors available</div>
+                            </div>
+                            <a href="https://wa.me/355695555561?text=I'm%20interested%20in%20Earldom%20A12%20Wireless%20Speaker" class="btn btn-outline">
+                                <span>Get Quote</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path d="M4 12H20M20 12L14 6M20 12L14 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-cta">
+                <div class="cta-content">
+                    <h3>Can't Find What You're Looking For?</h3>
+                    <p>We regularly update our inventory with the latest electric mobility solutions</p>
+                    <a href="https://wa.me/355695555561" class="btn btn-primary">Custom Order Request</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Services</h2>
+                <p class="section-subtitle">Comprehensive maintenance and repair solutions for your electric vehicles</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Diagnostics & Repair</h3>
+                    <p>Advanced diagnostic tools to identify and fix issues with electric scooters and e-bikes.</p>
+                    <ul class="service-features">
+                        <li>Motor diagnostics</li>
+                        <li>Battery testing</li>
+                        <li>Electronic system repair</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Battery Services</h3>
+                    <p>Professional battery maintenance, replacement, and optimization services.</p>
+                    <ul class="service-features">
+                        <li>Battery health check</li>
+                        <li>Cell replacement</li>
+                        <li>Range optimization</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Maintenance Packages</h3>
+                    <p>Regular maintenance to keep your electric vehicle in perfect condition.</p>
+                    <ul class="service-features">
+                        <li>Brake adjustment</li>
+                        <li>Tire maintenance</li>
+                        <li>Software updates</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Performance Upgrade</h3>
+                    <p>Enhance your vehicle's performance with our professional upgrade services.</p>
+                    <ul class="service-features">
+                        <li>Speed optimization</li>
+                        <li>Custom tuning</li>
+                        <li>Accessory installation</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="services-cta">
+                <div class="cta-card">
+                    <div class="cta-content">
+                        <h3>Ready for Professional Service?</h3>
+                        <p>Book your appointment today and keep your electric vehicle running smoothly</p>
+                        <a href="https://wa.me/355695555561?text=I'd%20like%20to%20book%20a%20service%20appointment" class="btn btn-primary">Book Service Now</a>
+                    </div>
+                    <div class="cta-image">
+                        <div class="service-graphic"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Join hundreds of satisfied electric mobility enthusiasts in Tirana</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"The Xiaomi scooter from MOBILESTOP has transformed my daily commute. Professional service and great after-sales support!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <div class="author-name">Anisa K.</div>
+                            <div class="author-role">University Student</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"Excellent service for my e-bike repair. Fast, professional, and fairly priced. Highly recommended for electric vehicle owners!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">E</div>
+                        <div class="author-info">
+                            <div class="author-name">Eduard M.</div>
+                            <div class="author-role">Delivery Professional</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"Bought the C7 Lite e-bike for my business. The team at MOBILESTOP provided excellent guidance and installation service."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">K</div>
+                        <div class="author-info">
+                            <div class="author-name">Klodian T.</div>
+                            <div class="author-role">Business Owner</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Why Choose MOBILESTOP</h2>
+                    <p class="lead">Pioneering electric mobility in Albania since 2020, we're committed to sustainable urban transportation solutions.</p>
+                    
+                    <div class="features-grid">
+                        <div class="feature">
+                            <div class="feature-icon">🏆</div>
+                            <div class="feature-content">
+                                <h4>Expert Knowledge</h4>
+                                <p>Deep understanding of electric vehicles and their technology</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">🛡️</div>
+                            <div class="feature-content">
+                                <h4>Warranty Protection</h4>
+                                <p>Comprehensive warranty on all products and services</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">⚡</div>
+                            <div class="feature-content">
+                                <h4>Fast Service</h4>
+                                <p>Quick turnaround times for repairs and maintenance</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">💬</div>
+                            <div class="feature-content">
+                                <h4>Local Support</h4>
+                                <p>Albanian-based team providing personalized service</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <div class="card-content">
+                            <h3>Our Mission</h3>
+                            <p>To make electric mobility accessible and reliable for every Albanian</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Ready to join the electric revolution? We're here to help</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Connect With Us</h3>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">📱</div>
+                            <div class="method-content">
+                                <strong>WhatsApp Business</strong>
+                                <a href="https://wa.me/355695555561">+355 69 555 5561</a>
+                                <span>Fastest response</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">📸</div>
+                            <div class="method-content">
+                                <strong>Instagram</strong>
+                                <a href="https://instagram.com/mobilestop2">@mobilestop2</a>
+                                <span>Latest updates & stock</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">📍</div>
+                            <div class="method-content">
+                                <strong>Location</strong>
+                                <span>Tirana, Albania</span>
+                                <span>Visit by appointment</span>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">⏰</div>
+                            <div class="method-content">
+                                <strong>Business Hours</strong>
+                                <span>Mon-Sat: 9:00 - 18:00</span>
+                                <span>Sunday: By appointment</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-proof">
+                        <p>Join 2,500+ followers on <a href="https://instagram.com/mobilestop2">Instagram</a> for exclusive deals and new arrivals</p>
+                    </div>
+                </div>
+                
+                <div class="contact-action">
+                    <div class="action-card">
+                        <h3>Quick Contact</h3>
+                        <p>Prefer to message directly? Choose your option:</p>
+                        
+                        <div class="action-buttons">
+                            <a href="https://wa.me/355695555561" class="btn btn-whatsapp">
+                                <span>WhatsApp Chat</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0034 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </a>
+                            
+                            <a href="https://instagram.com/mobilestop2" class="btn btn-instagram">
+                                <span>DM on Instagram</span>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-mark">MS</div>
+                        <span class="logo-text">MOBILESTOP</span>
+                    </div>
+                    <p>Electric mobility • Celulare • Gadgets • Service</p>
+                    <div class="footer-tagline">
+                        <p>Redefining urban transportation in Albania</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Products</h4>
+                        <a href="#products">Electric Scooters</a>
+                        <a href="#products">E-Bikes</a>
+                        <a href="#products">Gadgets</a>
+                        <a href="#products">Accessories</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Services</h4>
+                        <a href="#services">Repairs</a>
+                        <a href="#services">Maintenance</a>
+                        <a href="#services">Diagnostics</a>
+                        <a href="#services">Upgrades</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Company</h4>
+                        <a href="#about">About Us</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#testimonials">Reviews</a>
+                        <a href="https://instagram.com/mobilestop2">Instagram</a>
+                    </div>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/mobilestop2" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                            </svg>
+                            Instagram
+                        </a>
+                        <a href="https://wa.me/355695555561" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0034 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy;  2025 QuolyTech. All rights reserved.</p>
+                    <p>Electric mobility solutions for Tirana, Albania</p>
+                </div>
+                
+                <div class="footer-hashtags">
+                    <div class="hashtag-group">
+                        <span>#scooter</span>
+                        <span>#electricscooter</span>
+                        <span>#ebike</span>
+                        <span>#mobilestop</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M18 15L12 9L6 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+</body>
+</html>
